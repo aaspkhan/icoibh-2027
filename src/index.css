@@ -323,8 +323,8 @@ button {
 .proceedings-badge strong {
   font-size: 1.45rem;
   font-weight: 800;
-  letter-spacing: 0.04em;
-  color: #6d1f7a;
+  letter-spacing: 0.02em;
+  color: var(--navy);
 }
 .proceedings-badge span { font-weight: 600; font-size: 0.95rem; }
 

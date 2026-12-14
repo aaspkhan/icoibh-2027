@@ -70,7 +70,7 @@ function Hero() {
             rel="noopener noreferrer"
             className="proceedings-badge"
           >
-            <strong>IET</strong>
+            <strong>Springer</strong>
             <span>Conference Proceedings</span>
           </a>
         </div>

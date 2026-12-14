@@ -24,9 +24,9 @@ export const conference = {
   // Proceedings partner – still at proposal stage.
   proceedings: {
     label: "Proceedings (to be proposed)",
-    publisher: "IET Conference Proceedings",
-    fullName: "IET Conference Proceedings (to be proposed)",
-    url: "https://digital-library.theiet.org/content/conferences",
+    publisher: "Springer Conference Proceedings",
+    fullName: "Springer Conference Proceedings (to be proposed)",
+    url: "https://link.springer.com/",
   },
   // Paper submission portal. Replace with the real CMT link once created.
   submissionUrl: "https://cmt3.research.microsoft.com/ICOIBH2027",
@@ -212,7 +212,7 @@ export const authorGuidelines = {
   publication: [
     "The top 10 papers will be published in a Scopus indexed journal.",
     "The next 20-40 papers will be published as chapters in Scopus indexed books.",
-    "All remaining accepted and registered papers will be included in the conference proceedings, proposed for publication with IET Conference Proceedings (to be proposed).",
+    "All remaining accepted and registered papers will be included in the conference proceedings, proposed for publication with Springer Conference Proceedings (to be proposed).",
   ],
 };
 
