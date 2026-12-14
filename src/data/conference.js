@@ -198,10 +198,8 @@ export const registrationGuidelines = [
 
 export const authorGuidelines = {
   maxPages: 6,
-  templates: {
-    word: "/templates/IET-Conference-Paper-Template.docx",
-    latex: "/templates/IET-Conference-Paper-LaTeX-Template.zip",
-  },
+  // Springer's official author guidelines page (Word and LaTeX templates are downloaded from there).
+  templateUrl: "https://link.springer.com/series/558/information-for-authors-and-editors",
   reviewProcess: [
     "At first, the manuscripts received would be evaluated from the purview of the scope of this conference.",
     "Screened submissions undergo an initial quality check through Turnitin Software for potential similarity with published literature.",

@@ -4,13 +4,13 @@ import { CheckList } from "../components/Common";
 import { Download } from "../components/Icons";
 
 export default function Instructions() {
-  const { templates } = authorGuidelines;
   return (
     <div className="page container-md prose">
       <h2>Paper Submission Instructions:</h2>
       <p>
         While preparing your manuscript, we recommend to copy paste your content directly into the{" "}
-        <strong>IET Conference Paper template</strong> (Word or LaTeX, available below).
+        <strong>Springer Conference Proceedings template</strong> (Word or LaTeX, available from
+        Springer below).
       </p>
       <p>Maximum Paper size : {authorGuidelines.maxPages} Pages</p>
 
@@ -27,15 +27,19 @@ export default function Instructions() {
 
       <h2>Paper Template:</h2>
       <p>
-        Authors must prepare the final paper using the <strong>IET Conference Paper template</strong>{" "}
-        (two-column format, as used for IET Conference Proceedings).
+        Authors must prepare the final paper using the{" "}
+        <strong>Springer Conference Proceedings template</strong> (single-column LNCS format, as
+        used for Springer Conference Proceedings). The Word and LaTeX templates are available on
+        Springer&apos;s author guidelines page.
       </p>
       <div className="template-buttons">
-        <a className="btn-navy" href={templates.word} download>
-          <Download className="icon-md" /> Download Word Template
-        </a>
-        <a className="btn-navy" href={templates.latex} download>
-          <Download className="icon-md" /> Download LaTeX Template
+        <a
+          className="btn-navy"
+          href={authorGuidelines.templateUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <Download className="icon-md" /> Springer Templates &amp; Author Guidelines
         </a>
       </div>
 

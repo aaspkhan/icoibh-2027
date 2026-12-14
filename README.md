@@ -26,7 +26,7 @@ All text, dates, tracks, fees, committee lists, speakers and links live in **`sr
 | Proceedings partner | `conference.proceedings` |
 | Footer developer credit | `conference.developedBy` |
 
-Images are in `public/images/`, IET paper templates in `public/templates/`.
+Images are in `public/images/`. Paper templates link to Springer's author guidelines (`authorGuidelines.templateUrl`).
 
 ## Pages / routes
 
@@ -35,7 +35,7 @@ Images are in `public/images/`, IET paper templates in `public/templates/`.
 | `/` | Home (hero, about, call for papers, key dates, schedule, registration & pricing, venue) |
 | `/about` | University, department, vision/mission, conference objectives |
 | `/program` | Keynote speakers, organising committee, student committee |
-| `/registration` | Author instructions (IET template, review process, publication) |
+| `/registration` | Author instructions (Springer template, review process, publication) |
 | `/submissions` | Paper submission |
 | `/advisory-board` | International / National advisory board |
 | `/plan-travel` | Discover Tiruchirappalli |
