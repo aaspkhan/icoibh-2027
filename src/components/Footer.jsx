@@ -10,7 +10,7 @@ const about = [
 ];
 const quick = [
   { to: "/#callforpapers", label: "Call for Papers" },
-  { to: "/registration", label: "Online Registration" },
+  { to: "/register", label: "Online Registration" },
   { to: "/program#keynote", label: "Plenary/Keynote/Invited Speakers" },
 ];
 

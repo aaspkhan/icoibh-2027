@@ -72,7 +72,7 @@ function Hero() {
           >
             Paper Submission <ArrowRight className="icon-md" />
           </a>
-          <button type="button" className="btn btn-pink" onClick={() => navigate("/registration")}>
+          <button type="button" className="btn btn-pink" onClick={() => navigate("/register")}>
             Register <ArrowRight className="icon-md" />
           </button>
         </div>

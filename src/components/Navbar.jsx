@@ -11,6 +11,7 @@ const links = [
     children: [
       { to: "/registration", label: "Instructions" },
       { to: "/submissions", label: "Paper Submission" },
+      { to: "/register", label: "Registration" },
     ],
   },
   { to: "/advisory-board", label: "Advisory Board" },
@@ -18,7 +19,7 @@ const links = [
   { to: "/reach-us", label: "Reach Us" },
 ];
 
-const guidelinePaths = ["/registration", "/submissions"];
+const guidelinePaths = ["/registration", "/submissions", "/register"];
 
 export default function Navbar() {
   const location = useLocation();

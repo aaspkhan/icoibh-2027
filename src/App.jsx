@@ -7,6 +7,7 @@ import About from "./pages/About";
 import Program from "./pages/Program";
 import Instructions from "./pages/Instructions";
 import Submissions from "./pages/Submissions";
+import Registration from "./pages/Registration";
 import AdvisoryBoard from "./pages/AdvisoryBoard";
 import PlanTravel from "./pages/PlanTravel";
 import ReachUs from "./pages/ReachUs";
@@ -24,6 +25,7 @@ export default function App() {
           <Route path="/program" element={<Program />} />
           <Route path="/registration" element={<Instructions />} />
           <Route path="/submissions" element={<Submissions />} />
+          <Route path="/register" element={<Registration />} />
           <Route path="/advisory-board" element={<AdvisoryBoard />} />
           <Route path="/plan-travel" element={<PlanTravel />} />
           <Route path="/reach-us" element={<ReachUs />} />
