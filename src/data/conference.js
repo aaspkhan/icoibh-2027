@@ -197,7 +197,6 @@ export const registrationGuidelines = [
 ];
 
 export const authorGuidelines = {
-  maxPages: 6,
   // Springer's official author guidelines page (Word and LaTeX templates are downloaded from there).
   templateUrl: "https://link.springer.com/series/558/information-for-authors-and-editors",
   reviewProcess: [

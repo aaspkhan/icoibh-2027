@@ -12,7 +12,6 @@ export default function Instructions() {
         <strong>Springer Conference Proceedings template</strong> (Word or LaTeX, available from
         Springer below).
       </p>
-      <p>Maximum Paper size : {authorGuidelines.maxPages} Pages</p>
 
       <h2>Review Process:</h2>
       <CheckList items={authorGuidelines.reviewProcess} />
