@@ -325,7 +325,7 @@ export const committee = {
     ["Dr. N. Saranya", "Assistant Professor"],
     ["Dr. V. Mani", "Assistant Professor"],
     ["Dr. S. Rahmath Nisha", "Assistant Professor"],
-    ["Dr. Sarswati S.", "Assistant Professor"],
+    ["Dr. S. Saraswathi", "Assistant Professor"],
   ],
   members: [
     ["Dr. S. Sakthivel", "Assistant Professor"],
