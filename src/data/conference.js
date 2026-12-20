@@ -23,7 +23,7 @@ export const conference = {
     endsAt: "2027-08-13T16:40:00+05:30",
   },
   venueShort: "SRM Institute of Science and Technology",
-  proposedWebsite: "www.icoibh2027.org",
+  proposedWebsite: "icoibh-2027.netlify.app",
   // Proceedings partner – still at proposal stage.
   proceedings: {
     label: "Proceedings (to be proposed)",
