@@ -19,8 +19,7 @@ export default function Instructions() {
       <h2>Publication and Indexing:</h2>
       <p>
         The articles submitted to the {conference.fullName} ({conference.shortName}) will be
-        subjected to double-blind peer review by the panel of experts. After review, the selected
-        papers will be published as follows:
+        subjected to double-blind peer review by the panel of experts.
       </p>
       <CheckList items={authorGuidelines.publication} />
 

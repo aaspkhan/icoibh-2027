@@ -207,8 +207,6 @@ export const authorGuidelines = {
     "One reviewer would not review more than three manuscripts.",
   ],
   publication: [
-    "The top 10 papers will be published in a Scopus indexed journal.",
-    "The next 20-40 papers will be published as chapters in Scopus indexed books.",
     "All remaining accepted and registered papers will be included in the conference proceedings, proposed for publication with Springer Conference Proceedings (to be proposed).",
   ],
 };
