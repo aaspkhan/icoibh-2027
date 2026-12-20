@@ -18,6 +18,9 @@ export const conference = {
     day2: { day: "13", suffix: "th", label: "13th August 2027" },
     monthYear: "AUGUST 2027",
     range: "12th and 13th August 2027",
+    // Countdown target (India time): Day 1 inauguration → Day 2 sessions close.
+    startsAt: "2027-08-12T09:30:00+05:30",
+    endsAt: "2027-08-13T16:40:00+05:30",
   },
   venueShort: "SRM Institute of Science and Technology",
   proposedWebsite: "www.icoibh2027.org",

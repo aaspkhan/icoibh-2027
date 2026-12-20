@@ -10,6 +10,7 @@ import {
   tracks,
 } from "../data/conference";
 import { SectionTitle, TBA } from "../components/Common";
+import Countdown from "../components/Countdown";
 import { ArrowRight, Calendar, ChevronRight, Pin } from "../components/Icons";
 
 function Hero() {
@@ -35,18 +36,32 @@ function Hero() {
           ))}
         </p>
 
-        <p className="hero-meta">
-          <Calendar className="icon-lg" />
-          <span>
-            {dates.day1.day}
-            <sup>{dates.day1.suffix}</sup> &amp; {dates.day2.day}
-            <sup>{dates.day2.suffix}</sup> {dates.monthYear}
-          </span>
-        </p>
-        <Link to="/reach-us" className="hero-meta">
-          <Pin className="icon-lg" />
-          <span>{conference.venueShort}</span>
-        </Link>
+        <Countdown startsAt={dates.startsAt} endsAt={dates.endsAt} name={conference.shortName} />
+
+        <div className="hero-cards">
+          <div className="hero-card">
+            <span className="hero-card-icon hero-card-icon--date">
+              <Calendar className="icon-md" />
+            </span>
+            <span className="hero-card-text">
+              <span className="hero-card-label">Date</span>
+              <span className="hero-card-value">
+                {dates.day1.day}
+                <sup>{dates.day1.suffix}</sup> &amp; {dates.day2.day}
+                <sup>{dates.day2.suffix}</sup> {dates.monthYear}
+              </span>
+            </span>
+          </div>
+          <Link to="/reach-us" className="hero-card">
+            <span className="hero-card-icon hero-card-icon--venue">
+              <Pin className="icon-md" />
+            </span>
+            <span className="hero-card-text">
+              <span className="hero-card-label">Venue</span>
+              <span className="hero-card-value">{conference.venueShort}</span>
+            </span>
+          </Link>
+        </div>
 
         <div className="hero-buttons">
           <a
