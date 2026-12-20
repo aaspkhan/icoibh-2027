@@ -207,7 +207,7 @@ export const authorGuidelines = {
     "One reviewer would not review more than three manuscripts.",
   ],
   publication: [
-    "All remaining accepted and registered papers will be included in the conference proceedings, proposed for publication with Springer Conference Proceedings (to be proposed).",
+    "All accepted and registered papers will be included in the conference proceedings, proposed for publication with Springer Conference Proceedings (to be proposed).",
   ],
 };
 
@@ -311,7 +311,6 @@ export const committee = {
     ["Dr. Siva Subramanian R", "Associate Professor"],
     ["Dr. Sathish Kumar K", "Associate Professor"],
     ["Dr. Rahul Shrivastava", "Associate Professor"],
-    ["Dr. Dhanasekaran K", "Associate Professor"],
     ["Dr. Chitradevi D.", "Associate Professor"],
   ],
   treasurers: [
